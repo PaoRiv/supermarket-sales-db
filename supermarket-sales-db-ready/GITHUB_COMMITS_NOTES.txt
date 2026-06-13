@@ -1,0 +1,12 @@
+Commits recomendados:
+
+1. Initial project structure
+2. Add database schema
+3. Add preprocessing script
+4. Add insert SQL generator
+5. Add project SQL queries
+6. Add database triggers
+7. Add PHP database connection
+8. Add main web pages
+9. Add insert and update forms
+10. Add README documentation
